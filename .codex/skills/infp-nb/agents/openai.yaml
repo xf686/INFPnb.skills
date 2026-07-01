@@ -1,0 +1,7 @@
+interface:
+  display_name: "INFPnb.skills"
+  short_description: "Turn INFP inner friction into creative action."
+  brand_color: "#6B8F71"
+  default_prompt: "Use $infp-nb to help me turn this INFP procrastination and creative block into one small finished action."
+policy:
+  allow_implicit_invocation: true
